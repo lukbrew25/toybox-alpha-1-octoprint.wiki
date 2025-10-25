@@ -18,7 +18,7 @@ For this tutorial, you will need the hex wrenches that came with your toybox, Ph
 
 ### Warning
 
-This will most certainly void your warranty. Also, this is completely unofficial so you will not receive any support from Toybox.
+This will most certainly void your warranty. Also, this is completely unofficial so you will not receive any support from Toybox. (This is a personal project unrelated to Toybox or Octoprint/Octopi.)
 
 ## Step 1
 
