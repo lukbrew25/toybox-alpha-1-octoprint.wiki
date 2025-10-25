@@ -14,7 +14,7 @@ I believe that the camera mount should work on all Alpha 1 printers. Octoprint i
 
 ### Required items
 
-For this tutorial, you will need the hex wrenches that came with your toybox, Phillips head drivers of multiple sizes, a Raspberry Pi camera (this is designed for V2/V2.1 but may work with other versions) + ribbon cable, a Raspberry Pi (I used 4B but any Octopi supported version works), microsd/usb drive for the Pi, a USB-B to USB-A printer cable (read step 3 for more info), and this Pi Cam mount: URL HERE LATER!!!
+For this tutorial, you will need the hex wrenches that came with your toybox, Phillips head drivers of multiple sizes, a Raspberry Pi camera (this is designed for V2/V2.1 but may work with other versions) + ribbon cable, a Raspberry Pi (I used 4B but any Octopi supported version works), microsd/usb drive for the Pi, a USB-B to USB-A printer cable (read step 3 for more info), [and this Pi Cam mount: https://makerworld.com/en/models/1925119-toybox-alpha-1-rpi-camera-mount-side-panels](https://makerworld.com/en/models/1925119-toybox-alpha-1-rpi-camera-mount-side-panels)
 
 ### Warning
 
