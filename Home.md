@@ -115,6 +115,6 @@ Also, be sure to go to "settings>gcode scripts>Before print started" and add the
 
 ## Step 13
 
-Now, Octoprint should work normally. You will need a slicer to use it though. I recommend Cura (I also won't go into detail on how exactly to use it). If you already have a custom Toybox profile, use that. Otherwise, download Cura 5.11 or later and use the built-in Toybox profile (made by me!).
+Now, Octoprint should work normally. You will need a slicer to use it though. I recommend Cura (I also won't go into detail on how exactly to use it). If you already have a custom Toybox profile, use that. Otherwise, download Cura 5.11 or later and use the built-in Toybox profile (contributed by me!).
 
 ![alt](https://github.com/lukbrew25/toybox-alpha-1-octoprint/blob/main/cura.png)
